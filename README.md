@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png"
+  <img src="assets/profile-banner.webp"
        alt="Viet Anh Nguyen — Software Engineer & Product Builder"
        width="100%" />
 </p>
