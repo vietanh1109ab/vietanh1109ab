@@ -1,9 +1,8 @@
 <p align="center">
-  <a href="https://github.com/vietanh1109ab/chrono-zero-tourbillon">
-    <img src="assets/profile-banner.png" alt="Viet Anh Nguyen — Software Engineer & Product Builder featuring CHRONO-ZERO CZ-01 Flying Tourbillon" width="100%" />
-  </a>
+  <img src="assets/profile-banner.png"
+       alt="Viet Anh Nguyen — Software Engineer & Product Builder"
+       width="100%" />
 </p>
-
 Software engineer and independent product builder working across **TypeScript, Python, and Rust**.
 
 I build local-first desktop software, quantitative and fintech tooling, full-stack escrow platforms, and procedural 3D WebGL experiences.
